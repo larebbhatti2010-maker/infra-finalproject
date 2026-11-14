@@ -1,0 +1,1110 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LarebStore</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        .navbar {
+            background-color: #DC3545;
+        }
+
+        .carousel img {
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .card {
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-img {
+            height: 280px;
+            object-fit: cover;
+        }
+
+        footer a {
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: #DC3545 !important;
+        }
+
+        /* Responsive Carousel */
+
+        .responsive-carousel img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Tablet */
+
+        @media (max-width: 992px) {
+            .responsive-carousel img {
+                height: 400px;
+            }
+        }
+
+        /* Mobile */
+
+        @media (max-width: 576px) {
+            .responsive-carousel {
+                margin-top: 20px !important;
+            }
+
+            .responsive-carousel img {
+                height: 220px;
+                object-fit: cover;
+            }
+
+            .carousel-control-prev,
+            .carousel-control-next {
+                width: 12%;
+            }
+
+            .carousel-control-prev-icon,
+            .carousel-control-next-icon {
+                width: 25px;
+                height: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg">
+
+        <div class="container">
+
+            <!-- Logo -->
+
+            <a class="navbar-brand" href="index.html">
+
+                <img
+                    src="logo.png"
+                    alt="LarebStore Logo"
+                    height="55">
+
+            </a>
+
+            <!-- Mobile Button -->
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Navbar Links -->
+
+            <div
+                class="collapse navbar-collapse"
+                id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <!-- Home -->
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link active text-white"
+                            href="index.html">
+
+                            Home
+
+                        </a>
+
+                    </li>
+
+                    <!-- Perfume -->
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link text-white"
+                            href="#perfume">
+
+                            Perfume
+
+                        </a>
+
+                    </li>
+
+                    <!-- Shoes -->
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link text-white"
+                            href="#SHOES">
+
+                            Shoes
+
+                        </a>
+
+                    </li>
+
+                    <!-- Bags -->
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link text-white"
+                            href="#bags">
+
+                            Bags
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+                <!-- Search -->
+
+                <form class="d-flex" role="search">
+
+                    <input
+                        class="form-control me-2"
+                        type="search"
+                        placeholder="Search products"
+                        aria-label="Search">
+
+                    <button
+                        class="btn btn-outline-light"
+                        type="submit">
+
+                        Search
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= CAROUSEL ================= -->
+
+    <div
+        id="carouselExample"
+        class="carousel slide responsive-carousel"
+        data-bs-ride="carousel"
+        style="margin-top: 40px;">
+
+        <div class="carousel-inner">
+
+            <!-- Banner 1 -->
+
+            <div class="carousel-item active">
+
+                <img
+                    src="bannar1 (3).png"
+                    class="d-block w-100"
+                    alt="Lareb Store Banner 1">
+
+            </div>
+
+            <!-- Banner 2 -->
+
+            <div class="carousel-item">
+
+                <img
+                    src="bannar1 (2).png"
+                    class="d-block w-100"
+                    alt="Lareb Store Banner 2">
+
+            </div>
+
+            <!-- Banner 3 -->
+
+            <div class="carousel-item">
+
+                <img
+                    src="bannar1 (1).png"
+                    class="d-block w-100"
+                    alt="Lareb Store Banner 3">
+
+            </div>
+
+        </div>
+
+        <!-- Previous Button -->
+
+        <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="prev">
+
+            <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true">
+            </span>
+
+            <span class="visually-hidden">
+                Previous
+            </span>
+
+        </button>
+
+        <!-- Next Button -->
+
+        <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="next">
+
+            <span
+                class="carousel-control-next-icon"
+                aria-hidden="true">
+            </span>
+
+            <span class="visually-hidden">
+                Next
+            </span>
+
+        </button>
+
+    </div>
+
+
+    <!-- ================= BAG HEADING ================= -->
+
+    <div
+        class="container text-center mt-5"
+        id="bags">
+
+        <h2 class="mb-1">
+            BAG COLLECTION
+        </h2>
+
+        <p class="text-muted">
+            Best Ladies Bag Collection 2026
+        </p>
+
+    </div>
+
+
+    <!-- ================= BAG COLLECTION ================= -->
+
+    <div class="container mt-4">
+
+        <div class="row g-4">
+
+            <!-- Bag 1 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="download (5).jpg"
+                        class="card-img-top product-img"
+                        alt="Elegant Ladies Bag">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Elegant Ladies Bag
+                        </h5>
+
+                        <p class="card-text">
+                            Stylish and beautiful ladies bag.
+                        </p>
+
+                        <h6 class="text-danger">
+                            Rs. 4,500
+                        </h6>
+
+                        <a
+                            href="shop.php?product=Elegant%20Ladies%20Bag"
+                            class="btn btn-danger w-100">
+
+                            Buy Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Bag 2 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="download (6).jpg"
+                        class="card-img-top product-img"
+                        alt="Luxury Ladies Bag">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Luxury Ladies Bag
+                        </h5>
+
+                        <p class="card-text">
+                            Elegant bag with a premium finish.
+                        </p>
+
+                        <h6 class="text-danger">
+                            Rs. 3,999
+                        </h6>
+
+                        <a
+                            href="shop.php?product=Luxury%20Ladies%20Bag"
+                            class="btn btn-danger w-100">
+
+                            Buy Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Bag 3 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="bag1 (1).jpg"
+                        class="card-img-top product-img"
+                        alt="Fashion Ladies Bag">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Fashion Ladies Bag
+                        </h5>
+
+                        <p class="card-text">
+                            Trendy bag for everyday use.
+                        </p>
+
+                        <h6 class="text-danger">
+                            Rs. 3,499
+                        </h6>
+
+                        <a
+                            href="shop.php?product=Fashion%20Ladies%20Bag"
+                            class="btn btn-danger w-100">
+
+                            Buy Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Bag 4 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="bag1 (2).png"
+                        class="card-img-top product-img"
+                        alt="Premium Ladies Bag">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Premium Ladies Bag
+                        </h5>
+
+                        <p class="card-text">
+                            Beautiful premium quality bag.
+                        </p>
+
+                        <h6 class="text-danger">
+                            Rs. 4,200
+                        </h6>
+
+                        <a
+                            href="shop.php?product=Premium%20Ladies%20Bag"
+                            class="btn btn-danger w-100">
+
+                            Buy Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= PERFUME HEADING ================= -->
+
+    <div
+        class="container text-center mt-5"
+        id="perfume">
+
+        <h2>
+            PERFUME COLLECTION
+        </h2>
+
+        <p class="text-muted">
+            Best Perfume Collection 2026
+        </p>
+
+    </div>
+
+
+    <!-- ================= PERFUME COLLECTION ================= -->
+
+    <div class="container mt-4">
+
+        <div class="row g-4">
+
+            <!-- Perfume 1 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="perfume1.png"
+                        class="card-img-top product-img"
+                        alt="Floral Bloom Perfume">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Floral Bloom Perfume
+                        </h5>
+
+                        <p class="card-text">
+                            Fresh floral fragrance with a long-lasting scent.
+                        </p>
+
+                        <h6 class="text-danger">
+                            Rs. 4,500
+                        </h6>
+
+                        <a
+                            href="shop.php?product=Floral%20Bloom%20Perfume"
+                            class="btn btn-danger w-100">
+
+                            Buy Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Perfume 2 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="perfume4.jpg"
+                        class="card-img-top product-img"
+                        alt="Luxury Rose Perfume">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Luxury Rose Perfume
+                        </h5>
+
+                        <p class="card-text">
+                            Elegant rose fragrance with a premium finish.
+                        </p>
+
+                        <h6 class="text-danger">
+                            Rs. 3,999
+                        </h6>
+
+                        <a
+                            href="shop.php?product=Luxury%20Rose%20Perfume"
+                            class="btn btn-danger w-100">
+
+                            Buy Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Perfume 3 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="perfume2.jpg"
+                        class="card-img-top product-img"
+                        alt="Ocean Breeze Perfume">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Ocean Breeze Perfume
+                        </h5>
+
+                        <p class="card-text">
+                            Refreshing and captivating fragrance for everyday wear.
+                        </p>
+
+                        <h6 class="text-danger">
+                            Rs. 3,499
+                        </h6>
+
+                        <a
+                            href="shop.php?product=Ocean%20Breeze%20Perfume"
+                            class="btn btn-danger w-100">
+
+                            Buy Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Perfume 4 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="perfume3.png"
+                        class="card-img-top product-img"
+                        alt="Royal Oud Perfume">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Royal Oud Perfume
+                        </h5>
+
+                        <p class="card-text">
+                            Rich oud fragrance with a luxurious and lasting aroma.
+                        </p>
+
+                        <h6 class="text-danger">
+                            Rs. 4,200
+                        </h6>
+
+                        <a
+                            href="shop.php?product=Royal%20Oud%20Perfume"
+                            class="btn btn-danger w-100">
+
+                            Buy Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= SHOES HEADING ================= -->
+
+    <div
+        class="container text-center mt-5">
+
+        <h2>
+            SHOES COLLECTION
+        </h2>
+
+        <p class="text-muted">
+            Best Ladies Shoes Collection 2026
+        </p>
+
+    </div>
+
+
+    <!-- ================= SHOES COLLECTION ================= -->
+
+    <div
+        class="container mt-4 mb-5"
+        id="SHOES">
+
+        <div class="row g-4">
+
+            <!-- Shoes 1 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="shoes1.png"
+                        class="card-img-top product-img"
+                        alt="Elegant Ladies Heels">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Elegant Ladies Heels
+                        </h5>
+
+                        <p class="card-text">
+                            Stylish & Comfortable
+                        </p>
+
+                        <h6 class="text-danger">
+                            Rs. 4,500
+                        </h6>
+
+                        <a
+                            href="shop.php?product=Elegant%20Ladies%20Heels"
+                            class="btn btn-danger w-100">
+
+                            Buy Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Shoes 2 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="shoes2.jpg"
+                        class="card-img-top product-img"
+                        alt="Premium Ladies Sandals">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Premium Ladies Sandals
+                        </h5>
+
+                        <p class="card-text">
+                            Premium Quality
+                        </p>
+
+                        <h6 class="text-danger">
+                            Rs. 3,999
+                        </h6>
+
+                        <a
+                            href="shop.php?product=Premium%20Ladies%20Sandals"
+                            class="btn btn-danger w-100">
+
+                            Buy Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Shoes 3 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="shoes3.png"
+                        class="card-img-top product-img"
+                        alt="Ladies Casual Sneakers">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Ladies Casual Sneakers
+                        </h5>
+
+                        <p class="card-text">
+                            Trendy & Comfortable
+                        </p>
+
+                        <h6 class="text-danger">
+                            Rs. 3,499
+                        </h6>
+
+                        <a
+                            href="shop.php?product=Ladies%20Casual%20Sneakers"
+                            class="btn btn-danger w-100">
+
+                            Buy Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Shoes 4 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="shoes4.jpg"
+                        class="card-img-top product-img"
+                        alt="Fashion Ladies Shoes">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Fashion Ladies Shoes
+                        </h5>
+
+                        <p class="card-text">
+                            Latest Collection 2026
+                        </p>
+
+                        <h6 class="text-danger">
+                            Rs. 4,200
+                        </h6>
+
+                        <a
+                            href="shop.php?product=Fashion%20Ladies%20Shoes"
+                            class="btn btn-danger w-100">
+
+                            Buy Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="text-center text-lg-start bg-dark text-white">
+
+        <!-- Social Media -->
+
+        <section
+            class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+
+            <div class="me-5 d-none d-lg-block">
+
+                <span>
+                    Get connected with Lareb Store on social networks:
+                </span>
+
+            </div>
+
+            <div>
+
+                <a href="#" class="me-4 text-white">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#" class="me-4 text-white">
+                    <i class="fab fa-twitter"></i>
+                </a>
+
+                <a href="#" class="me-4 text-white">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="#" class="me-4 text-white">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+                <a href="#" class="me-4 text-white">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer Links -->
+
+        <section>
+
+            <div class="container text-center text-md-start mt-5">
+
+                <div class="row mt-3">
+
+                    <!-- Lareb Store -->
+
+                    <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+
+                        <h6 class="text-uppercase fw-bold mb-4">
+
+                            <i class="fas fa-shopping-bag me-3"></i>
+
+                            Lareb Store
+
+                        </h6>
+
+                        <p>
+                            Welcome to Lareb Store, your stylish online destination
+                            for ladies bags, perfumes, shoes and fashion accessories.
+                        </p>
+
+                        <p>
+                            Discover trendy and beautiful products at affordable prices.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Products -->
+
+                    <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+
+                        <h6 class="text-uppercase fw-bold mb-4">
+                            Products
+                        </h6>
+
+                        <p>
+                            <a
+                                href="#bags"
+                                class="text-white text-decoration-none">
+
+                                Ladies Bags
+
+                            </a>
+                        </p>
+
+                        <p>
+                            <a
+                                href="#perfume"
+                                class="text-white text-decoration-none">
+
+                                Perfumes
+
+                            </a>
+                        </p>
+
+                        <p>
+                            <a
+                                href="#SHOES"
+                                class="text-white text-decoration-none">
+
+                                Shoes
+
+                            </a>
+                        </p>
+
+                        <p>
+                            <a
+                                href="clothes.html"
+                                class="text-white text-decoration-none">
+
+                                Clothes
+
+                            </a>
+                        </p>
+
+                    </div>
+
+
+                    <!-- Useful Links -->
+
+                    <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+
+                        <h6 class="text-uppercase fw-bold mb-4">
+                            Useful Links
+                        </h6>
+
+                        <p>
+                            <a
+                                href="index.html"
+                                class="text-white text-decoration-none">
+
+                                Home
+
+                            </a>
+                        </p>
+
+                        <p>
+                            <a
+                                href="about.html"
+                                class="text-white text-decoration-none">
+
+                                About Us
+
+                            </a>
+                        </p>
+
+                        <p>
+                            <a
+                                href="shop.php"
+                                class="text-white text-decoration-none">
+
+                                Shop
+
+                            </a>
+                        </p>
+
+                        <p>
+                            <a
+                                href="contact.html"
+                                class="text-white text-decoration-none">
+
+                                Contact Us
+
+                            </a>
+                        </p>
+
+                    </div>
+
+
+                    <!-- Contact -->
+
+                    <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+
+                        <h6 class="text-uppercase fw-bold mb-4">
+                            Contact
+                        </h6>
+
+                        <p>
+                            <i class="fas fa-home me-3"></i>
+                            Karachi, Pakistan
+                        </p>
+
+                        <p>
+                            <i class="fas fa-envelope me-3"></i>
+                            info@larebstore.com
+                        </p>
+
+                        <p>
+                            <i class="fas fa-phone me-3"></i>
+                            +92 300 1234567
+                        </p>
+
+                        <p>
+                            <i class="fab fa-whatsapp me-3"></i>
+                            +92 300 1234567
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Copyright -->
+
+        <div
+            class="text-center p-4"
+            style="background-color: rgba(0, 0, 0, 0.2);">
+
+            © 2026
+
+            <span class="fw-bold">
+                Lareb Store
+            </span>
+
+            | All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= BOOTSTRAP JS ================= -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
